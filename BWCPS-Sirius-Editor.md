@@ -1,0 +1,1 @@
+To simplify the specification of BWCPS instances this project provides an Eclipse Sirius editor with basic element creation tools.
