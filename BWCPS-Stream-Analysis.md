@@ -5,6 +5,10 @@ The BWCPS Project provides two exemplary analysis implementations for BWCPS Stre
 
 Further an extension point and interfaces are offered to create custom analyses for application on any BWCPS instances.
 
+## Run BWCPS Analyses
+
+To execute any BWCPS analysis on an model instance, right click the StreamRepository element (or any BWCPS element in the model) in the BWCPS TreeViewer and select either _Analyze BWCPS Instance -> Run all analyses_ or select a single specific analysis for execution _Analyze BWCPS Instance -> 'Analysis Name'_. After completion of the analysis any informations, warnings or errors will be displayed in the [Eclipse Problems View](https://help.eclipse.org/2020-06/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Freference%2Fref-31a.htm). Double clicking an analysis result will highlight the element concerned in the TreeViewer.
+
 ## BWCPS Timeliness Analysis
 
 The goal of the timeliness analysis is to calculate the latency a BWCPS Stream yields. This is achieved by summing up the total processing time needed for each node concerned by the stream. Eventual transmission latencies on NodeLinks are neglected by this algorithm.
