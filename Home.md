@@ -2,7 +2,7 @@
 
 This project is intended to provide a language for Stream modeling with respect to Edge- and Security-Analytics.
 
-1. [[BWCPS Stream Metamodel|BWCPS-Stream-Metamodel]]
+1. [[BWCPS Stream Model|BWCPS-Stream-Model]]
 2. [[BWCPS Stream Analysis|BWCPS-Stream-Analysis]]
     1. [[Timeliness|BWCPS-Stream-Analysis#bwcps-timeliness-analysis]]
     2. [[Bandwidth|BWCPS-Stream-Analysis#bwcps-bandwidth-analysis]]
