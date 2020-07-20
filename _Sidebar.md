@@ -1,6 +1,6 @@
 [[Home|Home]]
 
-[[Metamodel|BWCPS-Stream-Metamodel]]
+[[Model|BWCPS-Stream-Model]]
 
 [[Analysis|BWCPS-Stream-Analysis]]
 
